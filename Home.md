@@ -20,6 +20,9 @@ Notebooks by Sage Lichtenwalner:
 * [Profile_Examples_for_WHOI.ipynb](https://github.com/ooi-data-lab/data-lab-workshops/blob/master/Other_Examples/Profile_Examples_for_WHOI.ipynb)
 * [DL_March_Profiles_v2_Final.ipynb](https://github.com/ooi-data-lab/data-lab-workshops/blob/20af4b834d28d36339ed871eec756ed5ea55fca9/March2019/Activities/DL_March_Profiles_v2_Final.ipynb)
 
+Notebook by Lori Garzio:
+* [Theme4a_Pioneer_eddy.ipynb](https://github.com/ooi-data-lab/nugget-notebooks/blob/master/notebooks/Theme4a_Pioneer_eddy.ipynb)
+
 Notebook by Friedrich Knuth:
 * [depth_scatter.ipynb](https://github.com/oceanhackweek/ohw2018_tutorials/blob/master/day2/ooi_data_access/additional_notebooks/data_access_and_plotting/basic/netcdf_data/depth_scatter.ipynb)
 
